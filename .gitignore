@@ -1,0 +1,25 @@
+cat > .gitignore << 'EOF'
+# Environment
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs (kecuali etl.log)
+logs/*.log
+!logs/etl.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+EOF
+
+echo "✅ .gitignore dibuat"
